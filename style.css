@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  color: #fff;
+  text-align: center;
+}
+
+.container {
+  padding: 50px 20px;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  background: linear-gradient(90deg, #ff8a00, #e52e71);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.join-btn {
+  display: inline-block;
+  padding: 12px 25px;
+  background: #ff8a00;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.join-btn:hover {
+  background: #e52e71;
+  transform: scale(1.1);
+}
+
+/* Features Section */
+.features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 40px 0;
+}
+
+.card {
+  background: rgba(255,255,255,0.1);
+  margin: 10px;
+  padding: 20px;
+  border-radius: 15px;
+  font-size: 1.2rem;
+  transition: 0.3s;
+}
+
+.card:hover {
+  background: rgba(255,255,255,0.2);
+  transform: translateY(-5px);
+}
+
+/* Terms Section */
+.terms {
+  background: rgba(0,0,0,0.5);
+  padding: 20px;
+  margin: 30px;
+  border-radius: 10px;
+}
+
+.terms h2 {
+  color: #ff8a00;
+}
